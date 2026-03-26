@@ -1,0 +1,4 @@
+repository "Ordinary/Ordinary-game@13469864871291@cloud"
+  path "/"
+    br "/main"
+    co "/main"
